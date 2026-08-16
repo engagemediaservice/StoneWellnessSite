@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stone Weight Loss & Wellness | Medical Weight Loss, Hormone Optimization & Primary Care</title>
+<meta name="description" content="Personalized, evidence-based medical weight loss, hormone optimization, and primary care led by board-certified nurse practitioners Jennifer Stone and Vicky Stone-Gale. Book your consultation today." />
+<link rel="icon" type="image/png" href="brand_assets/StoneMark.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          mist: '#F2F6FA',
+          aqua: '#7EE6E1',
+          sky: '#5DB9F6',
+          royal: '#2563EB',
+          deep: '#0A1F4D',
+        },
+        fontFamily: {
+          display: ['Manrope', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+        boxShadow: {
+          soft: '0 25px 60px -25px rgba(10,31,77,0.30)',
+          card: '0 16px 40px -18px rgba(37,99,235,0.22)',
+          cardHover: '0 24px 50px -16px rgba(37,99,235,0.30)',
+          button: '0 14px 28px -8px rgba(37,99,235,0.45)',
+          buttonHover: '0 18px 34px -8px rgba(37,99,235,0.55)',
+          chat: '0 30px 70px -20px rgba(10,31,77,0.35)',
+        },
+        keyframes: {
+          floaty: { '0%,100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-12px)' } },
+          floatySlow: { '0%,100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(10px)' } },
+          pulseRing: { '0%': { transform: 'scale(0.85)', opacity: 0.6 }, '70%': { transform: 'scale(1.7)', opacity: 0 }, '100%': { opacity: 0 } },
+          popIn: { '0%': { transform: 'scale(0.9) translateY(8px)', opacity: 0 }, '100%': { transform: 'scale(1) translateY(0)', opacity: 1 } },
+        },
+        animation: {
+          floaty: 'floaty 6.5s ease-in-out infinite',
+          floatySlow: 'floatySlow 8s ease-in-out infinite',
+          pulseRing: 'pulseRing 2.4s cubic-bezier(0.2,0.6,0.4,1) infinite',
+          popIn: 'popIn 0.25s cubic-bezier(0.16,1,0.3,1)',
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  :root { color-scheme: light; }
+  body { font-family: 'Inter', sans-serif; }
+  h1, h2, h3, h4, .font-display { font-family: 'Manrope', sans-serif; }
+
+  .grain { position: absolute; inset: 0; opacity: 0.5; mix-blend-mode: overlay; pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E"); }
+
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
+  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.08s; }
+  .reveal-delay-2 { transition-delay: 0.16s; }
+  .reveal-delay-3 { transition-delay: 0.24s; }
+  .reveal-delay-4 { transition-delay: 0.32s; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  details.faq-item summary::-webkit-details-marker { display: none; }
+  details.faq-item[open] .faq-chevron { transform: rotate(180deg); }
+  details.faq-item[open] .faq-icon-wrap { background-color: #2563EB; color: #fff; }
+
+  .chat-scroll::-webkit-scrollbar { width: 6px; }
+  .chat-scroll::-webkit-scrollbar-thumb { background-color: #cfe0f7; border-radius: 999px; }
+
+  input:focus-visible, textarea:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible {
+    outline: 2px solid #2563EB; outline-offset: 2px; border-radius: 4px;
+  }
+</style>
+</head>
+
+<body class="bg-white text-slate-700 antialiased">
+
+<!-- ICON SPRITE -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6.5 9.5 17 4 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.75" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M8.3 12.3 10.8 14.8 15.7 9.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9.5 12 15l6-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M4.2 5.1C4.2 4 5.1 3.5 6 3.5h2c.6 0 1.1.4 1.2 1l.9 3.3c.1.5-.1 1-.5 1.3l-1.6 1.2a12.3 12.3 0 0 0 5.8 5.8l1.2-1.6c.3-.4.8-.6 1.3-.5l3.3.9c.6.1 1 .6 1 1.2v2c0 .9-.5 1.8-1.6 1.8C11.4 20.4 3.6 12.6 4.2 5.1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.25" y="5.5" width="17.5" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4.2 7 7.8 5.8L19.8 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-fax" viewBox="0 0 24 24"><path d="M6.5 9V4.5h11V9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="3.75" y="9" width="16.5" height="7.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6.5 14.5h11v5h-11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.25" width="17" height="15.25" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 3.4v4M16 3.4v4M3.5 10.4h17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.4" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.6 20c1.3-4 4.3-6.2 7.4-6.2s6 2.2 7.4 6.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12.6" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 12.6 14 9.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-trending" viewBox="0 0 24 24"><path d="M4 16.5 9 11l4 4 6.5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 6.7h5.5v5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.4 19 6.3v5.1c0 4.7-3 8.6-7 10.1-4-1.5-7-5.4-7-10.1V6.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.7 12.3l2.2 2.2 4.4-4.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 3.3s6.7 7.2 6.7 11.8a6.7 6.7 0 1 1-13.4 0C5.3 10.5 12 3.3 12 3.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M12 20.2s-7.6-4.6-9.9-9.2C.6 7.6 2.6 4.2 6.1 4c2-.2 3.7 1 4.7 2.4.4-.1.9-.1 1.3 0 1-1.4 2.7-2.6 4.7-2.4 3.5.2 5.5 3.6 4 7-2.3 4.6-9.8 9.2-9.8 9.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.3 12.3h2.9l1.4-2.7 1.9 4.6 1.4-2.7h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4.6" width="14" height="16.8" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="9" y="3.2" width="6" height="2.9" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.3 11h7.4M8.3 14.4h7.4M8.3 17.8h4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M3.8 12 20.5 4l-6 16.5-3.2-7.3z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M11.3 13.2 20.5 4" stroke="white" stroke-width="1.1" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 4.3c-4.8 0-8.7 3.3-8.7 7.3 0 2.3 1.3 4.4 3.4 5.8l-.9 3.3 3.7-1.7c.8.2 1.6.3 2.5.3 4.8 0 8.7-3.3 8.7-7.3s-3.9-8.3-8.7-8.3z" fill="currentColor"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6-4.3-4.2 6-.9z" fill="currentColor"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.5 7.2C6.8 7.6 5 9.7 5 12.6v4.2h5.4v-5.6H8.2c0-1.4 1-2.5 2.3-2.7L9.5 7.2Zm8 0c-2.7.4-4.5 2.5-4.5 5.4v4.2h5.4v-5.6h-2.2c0-1.4 1-2.5 2.3-2.7l-1-1.3Z" fill="currentColor"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-6.1 6.5-11A6.5 6.5 0 1 0 5.5 10c0 4.9 6.5 11 6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3.5 13.4 9.1 19 10.5 13.4 11.9 12 17.5 10.6 11.9 5 10.5 10.6 9.1 12 3.5Z" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<!-- ===================== HEADER ===================== -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-40 transition-all duration-300">
+  <div id="header-inner" class="mx-auto max-w-7xl px-5 sm:px-8 transition-all duration-300">
+    <div id="header-bar" class="mt-3 flex items-center justify-between rounded-2xl bg-white/80 backdrop-blur-lg px-4 sm:px-5 py-2.5 shadow-[0_10px_35px_-20px_rgba(10,31,77,0.35)] ring-1 ring-slate-900/5 transition-all duration-300">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <img src="brand_assets/StoneMark.png" alt="Stone Weight Loss & Wellness logo mark" class="h-9 w-9 sm:h-10 sm:w-10 object-contain" width="40" height="40" />
+        <span class="font-display font-extrabold tracking-tight text-deep leading-none text-[15px] sm:text-lg">
+          Stone Weight Loss<span class="block text-[10px] sm:text-xs font-semibold tracking-[0.18em] text-royal uppercase mt-0.5">& Wellness</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 font-display text-[14.5px] font-semibold text-deep/80">
+        <a href="#services" class="hover:text-royal transition-colors duration-200">Services</a>
+        <a href="#results" class="hover:text-royal transition-colors duration-200">Results</a>
+        <a href="#about" class="hover:text-royal transition-colors duration-200">About</a>
+        <a href="#faq" class="hover:text-royal transition-colors duration-200">FAQ</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-5">
+        <a href="tel:+19548073486" class="flex items-center gap-2 text-deep font-display font-semibold text-[14.5px] hover:text-royal transition-colors duration-200">
+          <svg class="h-4 w-4"><use href="#i-phone"/></svg>
+          (954) 807-3486
+        </a>
+        <a href="#contact" class="group inline-flex items-center gap-1.5 rounded-full bg-royal px-5 py-2.5 font-display font-semibold text-[14.5px] text-white shadow-button hover:shadow-buttonHover hover:-translate-y-0.5 active:translate-y-0 active:shadow-button transition-all duration-200">
+          Book a Consultation
+          <svg class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+
+      <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden flex items-center justify-center h-10 w-10 rounded-xl text-deep hover:bg-mist transition-colors duration-200">
+        <svg class="h-6 w-6" id="menu-icon-open"><use href="#i-menu"/></svg>
+        <svg class="h-6 w-6 hidden" id="menu-icon-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div id="mobile-menu" class="hidden lg:hidden mt-2 rounded-2xl bg-white shadow-soft ring-1 ring-slate-900/5 px-5 py-5 space-y-4">
+      <nav class="flex flex-col gap-1 font-display font-semibold text-deep text-[15px]">
+        <a href="#services" class="mobile-link py-2.5 border-b border-slate-100">Services</a>
+        <a href="#results" class="mobile-link py-2.5 border-b border-slate-100">Results</a>
+        <a href="#about" class="mobile-link py-2.5 border-b border-slate-100">About</a>
+        <a href="#faq" class="mobile-link py-2.5">FAQ</a>
+      </nav>
+      <a href="tel:+19548073486" class="flex items-center gap-2 text-deep font-display font-semibold text-[15px]">
+        <svg class="h-4 w-4"><use href="#i-phone"/></svg>
+        (954) 807-3486
+      </a>
+      <a href="#contact" class="mobile-link flex items-center justify-center gap-1.5 rounded-full bg-royal px-5 py-3 font-display font-semibold text-white shadow-button">
+        Book a Consultation
+        <svg class="h-4 w-4"><use href="#i-arrow-right"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===================== HERO ===================== -->
+<section class="relative overflow-hidden pt-36 sm:pt-40 lg:pt-44 pb-20 sm:pb-28">
+  <div class="absolute inset-0 bg-gradient-to-b from-mist via-white to-white -z-20"></div>
+  <div class="absolute -top-40 -right-40 h-[32rem] w-[32rem] rounded-full bg-gradient-to-br from-aqua/40 via-sky/30 to-transparent blur-3xl -z-10"></div>
+  <div class="absolute top-1/3 -left-52 h-[28rem] w-[28rem] rounded-full bg-gradient-to-tr from-sky/20 to-transparent blur-3xl -z-10"></div>
+
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-2 gap-16 lg:gap-10 items-center">
+    <div class="reveal">
+      <span class="inline-flex items-center gap-2 rounded-full bg-white ring-1 ring-royal/15 px-4 py-1.5 text-[11px] sm:text-xs font-display font-bold tracking-[0.16em] text-royal uppercase shadow-card">
+        <svg class="h-3.5 w-3.5"><use href="#i-sparkle"/></svg>
+        Medically Supervised Weight Loss & Wellness
+      </span>
+
+      <h1 class="mt-6 font-display font-extrabold tracking-[-0.03em] text-deep leading-[1.05] text-4xl sm:text-5xl lg:text-[3.4rem]">
+        Real transformation, guided by medical expertise.
+      </h1>
+
+      <p class="mt-6 text-lg leading-[1.7] text-slate-600 max-w-xl">
+        Personalized weight management, hormone optimization, and primary care from board-certified nurse practitioners — built around your body, your goals, and your life. Not a one-size-fits-all program.
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+        <a href="#contact" class="group inline-flex items-center justify-center gap-2 rounded-full bg-royal px-7 py-4 font-display font-semibold text-white shadow-button hover:shadow-buttonHover hover:-translate-y-0.5 active:translate-y-0 active:shadow-button transition-all duration-200 w-full sm:w-auto">
+          Book Your Consultation
+          <svg class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"><use href="#i-arrow-right"/></svg>
+        </a>
+        <a href="tel:+19548073486" class="inline-flex items-center justify-center gap-2 rounded-full bg-white ring-1 ring-slate-200 px-7 py-4 font-display font-semibold text-deep hover:ring-royal/40 hover:text-royal hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 w-full sm:w-auto">
+          <svg class="h-4 w-4"><use href="#i-phone"/></svg>
+          (954) 807-3486
+        </a>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-x-7 gap-y-3">
+        <div class="flex items-center gap-2 text-sm font-medium text-slate-600">
+          <svg class="h-4 w-4 text-royal shrink-0"><use href="#i-check-circle"/></svg>
+          Board-Certified Providers
+        </div>
+        <div class="flex items-center gap-2 text-sm font-medium text-slate-600">
+          <svg class="h-4 w-4 text-royal shrink-0"><use href="#i-check-circle"/></svg>
+          Evidence-Based Programs
+        </div>
+        <div class="flex items-center gap-2 text-sm font-medium text-slate-600">
+          <svg class="h-4 w-4 text-royal shrink-0"><use href="#i-check-circle"/></svg>
+          Personalized Care Plans
+        </div>
+      </div>
+    </div>
+
+    <div class="relative reveal reveal-delay-2">
+      <div class="absolute -inset-6 sm:-inset-10 -z-10">
+        <div class="absolute inset-0 rounded-[3rem] bg-gradient-to-br from-aqua/50 via-sky/40 to-royal/30 blur-2xl"></div>
+      </div>
+
+      <div class="relative rounded-[2.25rem] sm:rounded-[2.75rem] overflow-hidden shadow-soft ring-1 ring-white/60 aspect-[4/5] sm:aspect-[5/6] max-w-md mx-auto">
+        <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1000&q=80" alt="A nurse practitioner checking a smiling patient's blood pressure during a consultation" class="h-full w-full object-cover" width="1000" height="1200" loading="eager" />
+        <div class="absolute inset-0 bg-gradient-to-t from-deep/50 via-transparent to-transparent"></div>
+      </div>
+
+      <div class="absolute -bottom-6 -left-4 sm:-left-8 animate-floaty">
+        <div class="flex items-center gap-3 rounded-2xl bg-white/95 backdrop-blur px-4 py-3.5 shadow-soft ring-1 ring-slate-900/5 max-w-[15rem]">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-aqua to-sky p-1.5">
+            <img src="brand_assets/StoneMark.png" alt="" class="h-full w-full object-contain" />
+          </div>
+          <div>
+            <p class="font-display font-bold text-deep text-[13.5px] leading-tight">Personalized Care Plans</p>
+            <p class="text-[12px] text-slate-500 leading-tight mt-0.5">Tailored to your biology</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute -top-5 -right-3 sm:-right-8 animate-floatySlow">
+        <div class="flex items-center gap-3 rounded-2xl bg-white/95 backdrop-blur px-4 py-3.5 shadow-soft ring-1 ring-slate-900/5 max-w-[14rem]">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-royal/10 text-royal">
+            <svg class="h-5 w-5"><use href="#i-shield"/></svg>
+          </div>
+          <div>
+            <p class="font-display font-bold text-deep text-[13.5px] leading-tight">Board-Certified</p>
+            <p class="text-[12px] text-slate-500 leading-tight mt-0.5">DNP · APRN · FNP-BC</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRUST STRIP ===================== -->
+<section class="relative -mt-2 pb-16 sm:pb-20">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="reveal rounded-3xl bg-deep px-6 sm:px-10 py-8 shadow-soft grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-4">
+      <div class="flex items-center gap-3">
+        <svg class="h-6 w-6 text-aqua shrink-0"><use href="#i-shield"/></svg>
+        <span class="text-white/90 font-display font-semibold text-[13px] sm:text-sm leading-tight">Board-Certified Providers</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <svg class="h-6 w-6 text-aqua shrink-0"><use href="#i-clipboard"/></svg>
+        <span class="text-white/90 font-display font-semibold text-[13px] sm:text-sm leading-tight">Evidence-Based Protocols</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <svg class="h-6 w-6 text-aqua shrink-0"><use href="#i-user"/></svg>
+        <span class="text-white/90 font-display font-semibold text-[13px] sm:text-sm leading-tight">1:1 Personalized Plans</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <svg class="h-6 w-6 text-aqua shrink-0"><use href="#i-trending"/></svg>
+        <span class="text-white/90 font-display font-semibold text-[13px] sm:text-sm leading-tight">Ongoing Progress Monitoring</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services" class="relative py-20 sm:py-28 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-2xl reveal">
+      <span class="font-display font-bold tracking-[0.16em] text-royal uppercase text-xs">Our Services</span>
+      <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-deep text-3xl sm:text-4xl leading-[1.1]">Comprehensive care, personalized to you.</h2>
+      <p class="mt-4 text-lg leading-[1.7] text-slate-600">A complete, evidence-based approach to weight management and whole-body wellness — designed around your biology, not a generic protocol.</p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- card -->
+      <div class="reveal group relative rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card hover:shadow-cardHover p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1.5">
+        <div class="flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-royal/10 to-sky/10 text-royal">
+          <svg class="h-6 w-6"><use href="#i-scale"/></svg>
+        </div>
+        <h3 class="mt-5 font-display font-bold text-deep text-lg">Medical Weight Loss</h3>
+        <p class="mt-2.5 text-[15px] leading-[1.7] text-slate-600">Physician-guided programs combining proven medical treatments with personalized lifestyle strategy for real, sustainable results.</p>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-royal font-display font-semibold text-sm group/link">
+          Learn More
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+      <!-- card -->
+      <div class="reveal reveal-delay-1 group relative rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card hover:shadow-cardHover p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1.5">
+        <div class="flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-royal/10 to-sky/10 text-royal">
+          <svg class="h-6 w-6"><use href="#i-heart-pulse"/></svg>
+        </div>
+        <h3 class="mt-5 font-display font-bold text-deep text-lg">Hormone Optimization</h3>
+        <p class="mt-2.5 text-[15px] leading-[1.7] text-slate-600">Comprehensive hormone evaluation and therapy to restore energy, balance, and metabolic health as your body changes.</p>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-royal font-display font-semibold text-sm group/link">
+          Learn More
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+      <!-- card -->
+      <div class="reveal reveal-delay-2 group relative rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card hover:shadow-cardHover p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1.5">
+        <div class="flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-royal/10 to-sky/10 text-royal">
+          <svg class="h-6 w-6"><use href="#i-shield"/></svg>
+        </div>
+        <h3 class="mt-5 font-display font-bold text-deep text-lg">Primary Care</h3>
+        <p class="mt-2.5 text-[15px] leading-[1.7] text-slate-600">Ongoing primary care from experienced nurse practitioners, so your weight-loss journey is backed by whole-person medical oversight.</p>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-royal font-display font-semibold text-sm group/link">
+          Learn More
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+      <!-- card -->
+      <div class="reveal group relative rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card hover:shadow-cardHover p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1.5">
+        <div class="flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-royal/10 to-sky/10 text-royal">
+          <svg class="h-6 w-6"><use href="#i-droplet"/></svg>
+        </div>
+        <h3 class="mt-5 font-display font-bold text-deep text-lg">Nutrition Guidance</h3>
+        <p class="mt-2.5 text-[15px] leading-[1.7] text-slate-600">Personalized nutrition strategies that fit your life — no fad diets, just sustainable habits built on evidence, not extremes.</p>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-royal font-display font-semibold text-sm group/link">
+          Learn More
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+      <!-- card -->
+      <div class="reveal reveal-delay-1 group relative rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card hover:shadow-cardHover p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1.5">
+        <div class="flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-royal/10 to-sky/10 text-royal">
+          <svg class="h-6 w-6"><use href="#i-trending"/></svg>
+        </div>
+        <h3 class="mt-5 font-display font-bold text-deep text-lg">Progress Monitoring</h3>
+        <p class="mt-2.5 text-[15px] leading-[1.7] text-slate-600">Regular check-ins, lab work, and metrics tracking to make sure your plan keeps working as your body responds.</p>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-royal font-display font-semibold text-sm group/link">
+          Learn More
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+      <!-- card -->
+      <div class="reveal reveal-delay-2 group relative rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card hover:shadow-cardHover p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1.5">
+        <div class="flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-royal/10 to-sky/10 text-royal">
+          <svg class="h-6 w-6"><use href="#i-user"/></svg>
+        </div>
+        <h3 class="mt-5 font-display font-bold text-deep text-lg">Personalized Care & Support</h3>
+        <p class="mt-2.5 text-[15px] leading-[1.7] text-slate-600">Direct access to your care team for guidance, accountability, and adjustments whenever you need them.</p>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-royal font-display font-semibold text-sm group/link">
+          Learn More
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BENEFITS / RESULTS ===================== -->
+<section id="results" class="relative py-20 sm:py-28 scroll-mt-24 overflow-hidden">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-2 gap-16 items-center">
+    <div class="relative reveal order-2 lg:order-1">
+      <div class="absolute -inset-6 -z-10">
+        <div class="absolute inset-0 rounded-[3rem] bg-gradient-to-br from-royal/20 via-sky/25 to-aqua/25 blur-2xl"></div>
+      </div>
+      <div class="relative rounded-[2.5rem] overflow-hidden shadow-soft ring-1 ring-white/60 aspect-[4/5] max-w-md mx-auto">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=80" alt="A woman practicing yoga outdoors at sunset, reflecting renewed energy and confidence" class="h-full w-full object-cover" width="1000" height="1250" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-t from-deep/40 via-transparent to-transparent"></div>
+      </div>
+      <div class="absolute -bottom-8 -right-2 sm:-right-8 w-40 sm:w-48 rounded-[1.5rem] overflow-hidden shadow-soft ring-4 ring-white animate-floaty">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=80" alt="A colorful bowl of fresh, nutritious food" class="h-full w-full object-cover aspect-square" width="500" height="500" loading="lazy" />
+      </div>
+    </div>
+
+    <div class="order-1 lg:order-2">
+      <span class="font-display font-bold tracking-[0.16em] text-royal uppercase text-xs reveal">Why It Works</span>
+      <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-deep text-3xl sm:text-4xl leading-[1.1] reveal reveal-delay-1">Sustainable progress you can actually feel.</h2>
+      <p class="mt-4 text-lg leading-[1.7] text-slate-600 reveal reveal-delay-1">This isn't about a number on a scale. It's about how you feel in your body — every day, for the long run.</p>
+
+      <div class="mt-9 grid sm:grid-cols-2 gap-6">
+        <div class="reveal reveal-delay-2 flex gap-4">
+          <div class="shrink-0 flex h-11 w-11 items-center justify-center rounded-xl bg-royal/10 text-royal"><svg class="h-5 w-5"><use href="#i-scale"/></svg></div>
+          <div><h3 class="font-display font-bold text-deep">Sustainable Weight Loss</h3><p class="mt-1.5 text-[14.5px] leading-[1.7] text-slate-600">Programs built for long-term success, not quick fixes that don't last.</p></div>
+        </div>
+        <div class="reveal reveal-delay-2 flex gap-4">
+          <div class="shrink-0 flex h-11 w-11 items-center justify-center rounded-xl bg-royal/10 text-royal"><svg class="h-5 w-5"><use href="#i-heart-pulse"/></svg></div>
+          <div><h3 class="font-display font-bold text-deep">Renewed Energy</h3><p class="mt-1.5 text-[14.5px] leading-[1.7] text-slate-600">Balanced hormones and better nutrition mean feeling more like yourself, every day.</p></div>
+        </div>
+        <div class="reveal reveal-delay-3 flex gap-4">
+          <div class="shrink-0 flex h-11 w-11 items-center justify-center rounded-xl bg-royal/10 text-royal"><svg class="h-5 w-5"><use href="#i-sparkle"/></svg></div>
+          <div><h3 class="font-display font-bold text-deep">Lasting Confidence</h3><p class="mt-1.5 text-[14.5px] leading-[1.7] text-slate-600">Real progress you can see and feel builds confidence that carries into every part of life.</p></div>
+        </div>
+        <div class="reveal reveal-delay-3 flex gap-4">
+          <div class="shrink-0 flex h-11 w-11 items-center justify-center rounded-xl bg-royal/10 text-royal"><svg class="h-5 w-5"><use href="#i-shield"/></svg></div>
+          <div><h3 class="font-display font-bold text-deep">Long-Term Health</h3><p class="mt-1.5 text-[14.5px] leading-[1.7] text-slate-600">Ongoing monitoring supports your metabolic, cardiovascular, and hormonal health for years to come.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT / CREDIBILITY ===================== -->
+<section id="about" class="relative py-20 sm:py-28 bg-deep scroll-mt-24 overflow-hidden">
+  <div class="grain"></div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 h-[40rem] w-[40rem] bg-gradient-to-b from-royal/30 to-transparent rounded-full blur-3xl -z-10"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-2xl mx-auto text-center reveal">
+      <span class="font-display font-bold tracking-[0.16em] text-aqua uppercase text-xs">Who We Are</span>
+      <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-white text-3xl sm:text-4xl leading-[1.1]">Personalized, evidence-based care from providers who listen.</h2>
+      <p class="mt-4 text-lg leading-[1.7] text-white/70">Stone Weight Loss & Wellness was built on a simple idea: real, lasting transformation starts with a provider who treats you as an individual — not a protocol. Co-founders Jennifer Stone and Vicky Stone-Gale combine advanced clinical training with a compassionate, whole-person approach to help you build sustainable health, not just short-term results.</p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
+      <div class="reveal rounded-3xl bg-white/5 ring-1 ring-white/10 backdrop-blur p-7 sm:p-8 hover:bg-white/[0.08] transition-colors duration-300">
+        <img src="brand_assets/JenniferStone-real.png" alt="Jennifer Stone, DNP, APRN, FNP-BC, MSCP" class="h-20 w-20 rounded-2xl object-cover shadow-soft ring-1 ring-white/10" width="80" height="80" loading="lazy" />
+        <h3 class="mt-5 font-display font-bold text-white text-lg">Jennifer Stone</h3>
+        <p class="text-aqua font-display font-semibold text-[13px] tracking-wide mt-0.5">DNP, APRN, FNP-BC, MSCP</p>
+        <p class="text-white/50 text-[13px] font-medium mt-1">Co-Founder &amp; Nurse Practitioner</p>
+        <p class="mt-4 text-[14.5px] leading-[1.7] text-white/70">Board-certified in family practice with advanced certification in menopause and metabolic health.</p>
+      </div>
+      <div class="reveal reveal-delay-1 rounded-3xl bg-white/5 ring-1 ring-white/10 backdrop-blur p-7 sm:p-8 hover:bg-white/[0.08] transition-colors duration-300">
+        <img src="brand_assets/VickyStoneGale-real.png" alt="Vicky Stone-Gale, DNP, APRN, FNP-BC" class="h-20 w-20 rounded-2xl object-cover shadow-soft ring-1 ring-white/10" width="80" height="80" loading="lazy" />
+        <h3 class="mt-5 font-display font-bold text-white text-lg">Vicky Stone-Gale</h3>
+        <p class="text-aqua font-display font-semibold text-[13px] tracking-wide mt-0.5">DNP, APRN, FNP-BC</p>
+        <p class="text-white/50 text-[13px] font-medium mt-1">Co-Founder &amp; Nurse Practitioner</p>
+        <p class="mt-4 text-[14.5px] leading-[1.7] text-white/70">Board-certified family nurse practitioner focused on personalized, evidence-based weight management and primary care.</p>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-wrap justify-center gap-x-10 gap-y-4">
+      <div class="flex items-center gap-2 text-white/70 text-sm font-medium"><svg class="h-4 w-4 text-aqua"><use href="#i-check"/></svg>Doctorate-Level Training</div>
+      <div class="flex items-center gap-2 text-white/70 text-sm font-medium"><svg class="h-4 w-4 text-aqua"><use href="#i-check"/></svg>Board-Certified</div>
+      <div class="flex items-center gap-2 text-white/70 text-sm font-medium"><svg class="h-4 w-4 text-aqua"><use href="#i-check"/></svg>Evidence-Based Protocols</div>
+      <div class="flex items-center gap-2 text-white/70 text-sm font-medium"><svg class="h-4 w-4 text-aqua"><use href="#i-check"/></svg>Whole-Person Approach</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="relative py-20 sm:py-28 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-2xl mx-auto text-center reveal">
+      <span class="font-display font-bold tracking-[0.16em] text-royal uppercase text-xs">Patient Stories</span>
+      <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-deep text-3xl sm:text-4xl leading-[1.1]">Real people. Real progress.</h2>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-3 gap-6">
+      <div class="reveal rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card p-7 sm:p-8 flex flex-col">
+        <svg class="h-8 w-8 text-sky/70"><use href="#i-quote"/></svg>
+        <div class="flex gap-1 mt-4 text-royal">
+          <svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg>
+        </div>
+        <p class="mt-4 text-[15px] leading-[1.7] text-slate-600 flex-1">"For the first time, I feel like my care team is actually listening to me. The plan fits my life instead of the other way around."</p>
+        <div class="mt-6 flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-royal to-sky text-white font-display font-bold text-xs">DR</div>
+          <div>
+            <p class="font-display font-bold text-deep text-sm">Denise R.</p>
+            <p class="text-slate-500 text-xs">Weight Management Patient</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1 rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card p-7 sm:p-8 flex flex-col">
+        <svg class="h-8 w-8 text-sky/70"><use href="#i-quote"/></svg>
+        <div class="flex gap-1 mt-4 text-royal">
+          <svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg>
+        </div>
+        <p class="mt-4 text-[15px] leading-[1.7] text-slate-600 flex-1">"I've tried plenty of programs before. This is the first one that felt sustainable — and the support between visits made all the difference."</p>
+        <div class="mt-6 flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-royal to-sky text-white font-display font-bold text-xs">MT</div>
+          <div>
+            <p class="font-display font-bold text-deep text-sm">Michael T.</p>
+            <p class="text-slate-500 text-xs">Hormone Optimization Patient</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-2 rounded-3xl bg-white ring-1 ring-slate-900/5 shadow-card p-7 sm:p-8 flex flex-col">
+        <svg class="h-8 w-8 text-sky/70"><use href="#i-quote"/></svg>
+        <div class="flex gap-1 mt-4 text-royal">
+          <svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg><svg class="h-4 w-4"><use href="#i-star"/></svg>
+        </div>
+        <p class="mt-4 text-[15px] leading-[1.7] text-slate-600 flex-1">"I finally feel like myself again — more energy, more confidence, and a plan I can actually stick with."</p>
+        <div class="mt-6 flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-royal to-sky text-white font-display font-bold text-xs">AK</div>
+          <div>
+            <p class="font-display font-bold text-deep text-sm">Angela K.</p>
+            <p class="text-slate-500 text-xs">Primary Care Patient</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="mt-8 text-center text-xs text-slate-400">Patient testimonials reflect individual experiences. Individual results vary.</p>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="relative py-20 sm:py-28 bg-mist scroll-mt-24">
+  <div class="mx-auto max-w-3xl px-5 sm:px-8">
+    <div class="text-center reveal">
+      <span class="font-display font-bold tracking-[0.16em] text-royal uppercase text-xs">Questions</span>
+      <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-deep text-3xl sm:text-4xl leading-[1.1]">Frequently asked questions.</h2>
+    </div>
+
+    <div class="mt-12 space-y-4">
+      <details class="faq-item reveal group rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-card p-6 open:shadow-cardHover transition-shadow duration-300" open>
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+          <span class="flex items-center gap-3 font-display font-bold text-deep text-[15.5px]">
+            <span class="faq-icon-wrap flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-royal/10 text-royal transition-colors duration-300"><svg class="h-4 w-4"><use href="#i-calendar"/></svg></span>
+            What does a typical consultation include?
+          </span>
+          <svg class="faq-chevron h-5 w-5 text-slate-400 shrink-0 transition-transform duration-300"><use href="#i-chevron-down"/></svg>
+        </summary>
+        <p class="mt-4 pl-11 text-[14.5px] leading-[1.7] text-slate-600">Your first visit is a comprehensive one-on-one conversation about your health history, goals, and lifestyle, so your provider can build a plan specific to you — not a generic protocol.</p>
+      </details>
+
+      <details class="faq-item reveal group rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-card p-6 open:shadow-cardHover transition-shadow duration-300">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+          <span class="flex items-center gap-3 font-display font-bold text-deep text-[15.5px]">
+            <span class="faq-icon-wrap flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-royal/10 text-royal transition-colors duration-300"><svg class="h-4 w-4"><use href="#i-scale"/></svg></span>
+            Is this a good fit if I only have a small amount of weight to lose?
+          </span>
+          <svg class="faq-chevron h-5 w-5 text-slate-400 shrink-0 transition-transform duration-300"><use href="#i-chevron-down"/></svg>
+        </summary>
+        <p class="mt-4 pl-11 text-[14.5px] leading-[1.7] text-slate-600">Our programs are personalized to your goals, whether you're managing a significant health condition or fine-tuning your overall wellness.</p>
+      </details>
+
+      <details class="faq-item reveal group rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-card p-6 open:shadow-cardHover transition-shadow duration-300">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+          <span class="flex items-center gap-3 font-display font-bold text-deep text-[15.5px]">
+            <span class="faq-icon-wrap flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-royal/10 text-royal transition-colors duration-300"><svg class="h-4 w-4"><use href="#i-heart-pulse"/></svg></span>
+            What is hormone optimization?
+          </span>
+          <svg class="faq-chevron h-5 w-5 text-slate-400 shrink-0 transition-transform duration-300"><use href="#i-chevron-down"/></svg>
+        </summary>
+        <p class="mt-4 pl-11 text-[14.5px] leading-[1.7] text-slate-600">Hormone optimization evaluates and addresses imbalances — such as those related to menopause, thyroid, or metabolic function — that can affect weight, energy, and overall health.</p>
+      </details>
+
+      <details class="faq-item reveal group rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-card p-6 open:shadow-cardHover transition-shadow duration-300">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+          <span class="flex items-center gap-3 font-display font-bold text-deep text-[15.5px]">
+            <span class="faq-icon-wrap flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-royal/10 text-royal transition-colors duration-300"><svg class="h-4 w-4"><use href="#i-trending"/></svg></span>
+            How is my progress tracked?
+          </span>
+          <svg class="faq-chevron h-5 w-5 text-slate-400 shrink-0 transition-transform duration-300"><use href="#i-chevron-down"/></svg>
+        </summary>
+        <p class="mt-4 pl-11 text-[14.5px] leading-[1.7] text-slate-600">We use regular check-ins, lab work, and metrics tracking to monitor your progress and adjust your plan as your body responds.</p>
+      </details>
+
+      <details class="faq-item reveal group rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-card p-6 open:shadow-cardHover transition-shadow duration-300">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+          <span class="flex items-center gap-3 font-display font-bold text-deep text-[15.5px]">
+            <span class="faq-icon-wrap flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-royal/10 text-royal transition-colors duration-300"><svg class="h-4 w-4"><use href="#i-shield"/></svg></span>
+            Do you accept insurance?
+          </span>
+          <svg class="faq-chevron h-5 w-5 text-slate-400 shrink-0 transition-transform duration-300"><use href="#i-chevron-down"/></svg>
+        </summary>
+        <p class="mt-4 pl-11 text-[14.5px] leading-[1.7] text-slate-600">Coverage varies by plan and service. Our team will walk you through pricing and any applicable coverage during your consultation.</p>
+      </details>
+
+      <details class="faq-item reveal group rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-card p-6 open:shadow-cardHover transition-shadow duration-300">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+          <span class="flex items-center gap-3 font-display font-bold text-deep text-[15.5px]">
+            <span class="faq-icon-wrap flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-royal/10 text-royal transition-colors duration-300"><svg class="h-4 w-4"><use href="#i-sparkle"/></svg></span>
+            How soon will I notice results?
+          </span>
+          <svg class="faq-chevron h-5 w-5 text-slate-400 shrink-0 transition-transform duration-300"><use href="#i-chevron-down"/></svg>
+        </summary>
+        <p class="mt-4 pl-11 text-[14.5px] leading-[1.7] text-slate-600">Every body responds differently. Your provider will set realistic expectations and milestones with you during your consultation, and monitor progress closely along the way.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="relative py-20 sm:py-28 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-royal via-royal to-deep -z-20"></div>
+  <div class="absolute -top-24 -left-24 h-96 w-96 bg-aqua/20 rounded-full blur-3xl -z-10"></div>
+  <div class="absolute -bottom-24 -right-24 h-96 w-96 bg-sky/30 rounded-full blur-3xl -z-10"></div>
+  <div class="grain"></div>
+
+  <div class="relative mx-auto max-w-3xl px-5 sm:px-8 text-center reveal">
+    <span class="font-display font-bold tracking-[0.16em] text-aqua uppercase text-xs">Start Today</span>
+    <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-white text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1]">Ready to start your transformation?</h2>
+    <p class="mt-4 text-lg leading-[1.7] text-white/75 max-w-xl mx-auto">Book a one-on-one consultation with our care team and take the first step toward sustainable, lasting change.</p>
+    <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#contact" class="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-display font-semibold text-royal shadow-soft hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 w-full sm:w-auto">
+        Book Your Consultation
+        <svg class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"><use href="#i-arrow-right"/></svg>
+      </a>
+      <a href="tel:+19548073486" class="inline-flex items-center justify-center gap-2 font-display font-semibold text-white/90 hover:text-white transition-colors duration-200">
+        <svg class="h-4 w-4"><use href="#i-phone"/></svg>
+        or call (954) 807-3486
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT FORM ===================== -->
+<section id="contact" class="relative py-20 sm:py-28 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-5 gap-10">
+
+    <div class="lg:col-span-2 reveal">
+      <span class="font-display font-bold tracking-[0.16em] text-royal uppercase text-xs">Get Started</span>
+      <h2 class="mt-3 font-display font-extrabold tracking-[-0.03em] text-deep text-3xl leading-[1.1]">Request your consultation.</h2>
+      <p class="mt-4 text-[15.5px] leading-[1.7] text-slate-600">Fill out the form and our care team will reach out to schedule your one-on-one consultation.</p>
+
+      <div class="mt-8 space-y-4">
+        <a href="tel:+19548073486" class="flex items-center gap-4 rounded-2xl bg-mist p-4 hover:bg-royal/5 transition-colors duration-200">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-royal shadow-card"><svg class="h-5 w-5"><use href="#i-phone"/></svg></div>
+          <div><p class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Call Us</p><p class="font-display font-bold text-deep">(954) 807-3486</p></div>
+        </a>
+        <div class="flex items-center gap-4 rounded-2xl bg-mist p-4">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-royal shadow-card"><svg class="h-5 w-5"><use href="#i-fax"/></svg></div>
+          <div><p class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Fax</p><p class="font-display font-bold text-deep">(954) 507-1324</p></div>
+        </div>
+        <div class="flex items-center gap-4 rounded-2xl bg-mist p-4">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-royal shadow-card"><svg class="h-5 w-5"><use href="#i-user"/></svg></div>
+          <div><p class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Providers</p><p class="font-display font-bold text-deep text-sm">Jennifer Stone &amp; Vicky Stone-Gale</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-3 reveal reveal-delay-1">
+      <div class="rounded-[2rem] bg-white ring-1 ring-slate-900/5 shadow-soft p-6 sm:p-9 relative overflow-hidden">
+        <div class="absolute -top-16 -right-16 h-56 w-56 bg-gradient-to-br from-aqua/20 to-sky/10 rounded-full blur-2xl -z-0"></div>
+
+        <form id="consult-form" class="relative space-y-5" novalidate>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="f-name" class="block text-xs font-display font-bold text-deep uppercase tracking-wide mb-1.5">Full Name</label>
+              <input id="f-name" name="name" type="text" required placeholder="Jane Doe" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-[15px] text-deep placeholder:text-slate-400 focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition-shadow duration-200" />
+            </div>
+            <div>
+              <label for="f-phone" class="block text-xs font-display font-bold text-deep uppercase tracking-wide mb-1.5">Phone</label>
+              <input id="f-phone" name="phone" type="tel" required placeholder="(954) 555-0110" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-[15px] text-deep placeholder:text-slate-400 focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition-shadow duration-200" />
+            </div>
+          </div>
+
+          <div>
+            <label for="f-email" class="block text-xs font-display font-bold text-deep uppercase tracking-wide mb-1.5">Email</label>
+            <input id="f-email" name="email" type="email" required placeholder="jane@email.com" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-[15px] text-deep placeholder:text-slate-400 focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition-shadow duration-200" />
+          </div>
+
+          <div>
+            <label for="f-service" class="block text-xs font-display font-bold text-deep uppercase tracking-wide mb-1.5">Service Interest</label>
+            <select id="f-service" name="service" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-[15px] text-deep focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition-shadow duration-200 bg-white">
+              <option>Medical Weight Loss</option>
+              <option>Hormone Optimization</option>
+              <option>Primary Care</option>
+              <option>Not Sure Yet</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="f-message" class="block text-xs font-display font-bold text-deep uppercase tracking-wide mb-1.5">Tell Us About Your Goals</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="Share a bit about what you're hoping to achieve..." class="w-full rounded-xl border border-slate-200 px-4 py-3 text-[15px] text-deep placeholder:text-slate-400 focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition-shadow duration-200 resize-none"></textarea>
+          </div>
+
+          <button type="submit" class="group w-full inline-flex items-center justify-center gap-2 rounded-full bg-royal px-7 py-4 font-display font-semibold text-white shadow-button hover:shadow-buttonHover hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200">
+            Request My Consultation
+            <svg class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"><use href="#i-arrow-right"/></svg>
+          </button>
+          <p class="text-center text-xs text-slate-400">By submitting, you consent to be contacted by Stone Weight Loss & Wellness. This form does not create a provider-patient relationship.</p>
+        </form>
+
+        <!-- Success state (shown via JS after submit; no backend is wired up yet — connect to an email/CRM endpoint before launch) -->
+        <div id="consult-success" class="hidden relative text-center py-10">
+          <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-royal/10 text-royal">
+            <svg class="h-8 w-8"><use href="#i-check-circle"/></svg>
+          </div>
+          <h3 class="mt-5 font-display font-bold text-deep text-xl">Request received!</h3>
+          <p class="mt-2 text-slate-600 max-w-sm mx-auto">Thank you for reaching out. A member of our care team will contact you within one business day to schedule your consultation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="relative bg-deep pt-16 pb-8 overflow-hidden">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div class="lg:col-span-1">
+        <div class="flex items-center gap-2.5">
+          <img src="brand_assets/StoneMark.png" alt="Stone Weight Loss & Wellness logo mark" class="h-9 w-9 object-contain" />
+          <span class="font-display font-extrabold text-white leading-tight text-[15px]">Stone Weight Loss<span class="block text-[10px] font-semibold tracking-[0.18em] text-aqua uppercase mt-0.5">& Wellness</span></span>
+        </div>
+        <p class="mt-4 text-white/50 text-sm leading-[1.7]">Transform. Confidence. Care. For life.</p>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wide">Explore</h4>
+        <ul class="mt-4 space-y-2.5 text-white/60 text-sm">
+          <li><a href="#services" class="hover:text-aqua transition-colors duration-200">Services</a></li>
+          <li><a href="#results" class="hover:text-aqua transition-colors duration-200">Results</a></li>
+          <li><a href="#about" class="hover:text-aqua transition-colors duration-200">About</a></li>
+          <li><a href="#faq" class="hover:text-aqua transition-colors duration-200">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wide">Services</h4>
+        <ul class="mt-4 space-y-2.5 text-white/60 text-sm">
+          <li>Medical Weight Loss</li>
+          <li>Hormone Optimization</li>
+          <li>Primary Care</li>
+          <li>Nutrition Guidance</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wide">Contact</h4>
+        <ul class="mt-4 space-y-2.5 text-white/60 text-sm">
+          <li><a href="tel:+19548073486" class="flex items-center gap-2 hover:text-aqua transition-colors duration-200"><svg class="h-3.5 w-3.5"><use href="#i-phone"/></svg>(954) 807-3486</a></li>
+          <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5"><use href="#i-fax"/></svg>(954) 507-1324</li>
+        </ul>
+        <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 rounded-full bg-white/10 hover:bg-white/15 px-5 py-2.5 font-display font-semibold text-white text-sm transition-colors duration-200">
+          Book a Consultation
+          <svg class="h-3.5 w-3.5"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-14 pt-7 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-white/40 text-xs">
+      <p>&copy; <span id="year"></span> Stone Weight Loss & Wellness. All rights reserved.</p>
+      <p>Individual results may vary. This website does not provide medical advice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== CHATBOT ===================== -->
+<div id="chat-widget" class="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-50">
+  <div id="chat-panel" class="hidden mb-4 w-[calc(100vw-2.5rem)] max-w-[23rem] h-[28rem] max-h-[70vh] rounded-[1.75rem] bg-white shadow-chat ring-1 ring-slate-900/5 flex flex-col overflow-hidden origin-bottom-right animate-popIn">
+    <div class="flex items-center gap-3 px-5 py-4 bg-gradient-to-r from-royal to-sky">
+      <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/90 p-1.5">
+        <img src="brand_assets/StoneMark.png" alt="" class="h-full w-full object-contain" />
+      </div>
+      <div class="flex-1">
+        <p class="font-display font-bold text-white text-[14px] leading-tight">Stone Wellness Assistant</p>
+        <p class="text-white/80 text-[11.5px] leading-tight flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full bg-aqua inline-block"></span>Typically replies instantly</p>
+      </div>
+      <button id="chat-close" aria-label="Close chat" class="flex h-8 w-8 items-center justify-center rounded-full text-white/90 hover:bg-white/15 transition-colors duration-200">
+        <svg class="h-4.5 w-4.5 h-4 w-4"><use href="#i-x"/></svg>
+      </button>
+    </div>
+
+    <div id="chat-messages" class="chat-scroll flex-1 overflow-y-auto px-4 py-4 space-y-3 bg-mist/50">
+      <div class="flex gap-2 max-w-[85%]">
+        <div class="rounded-2xl rounded-tl-sm bg-white shadow-card px-4 py-3 text-[13.5px] leading-[1.6] text-slate-700">
+          Hi there — I'm the virtual assistant for Stone Weight Loss &amp; Wellness. Ask me about our programs, or book a consultation any time.
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-2 pt-1">
+        <button class="chat-quick text-[12.5px] font-display font-semibold text-royal bg-white ring-1 ring-royal/20 rounded-full px-3.5 py-2 hover:bg-royal hover:text-white transition-colors duration-200">Our Services</button>
+        <button class="chat-quick text-[12.5px] font-display font-semibold text-royal bg-white ring-1 ring-royal/20 rounded-full px-3.5 py-2 hover:bg-royal hover:text-white transition-colors duration-200">Our Process</button>
+        <button class="chat-quick text-[12.5px] font-display font-semibold text-royal bg-white ring-1 ring-royal/20 rounded-full px-3.5 py-2 hover:bg-royal hover:text-white transition-colors duration-200">Book a Consultation</button>
+      </div>
+    </div>
+
+    <form id="chat-form" class="flex items-center gap-2 border-t border-slate-100 p-3 bg-white">
+      <input id="chat-input" type="text" placeholder="Type your question..." autocomplete="off" class="flex-1 rounded-full bg-mist px-4 py-2.5 text-[13.5px] text-deep placeholder:text-slate-400 outline-none focus:ring-2 focus:ring-royal/20" />
+      <button type="submit" aria-label="Send message" class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-royal text-white hover:bg-royal/90 active:scale-95 transition-all duration-150">
+        <svg class="h-4 w-4"><use href="#i-send"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <button id="chat-toggle" aria-label="Open chat" class="relative flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-royal to-sky text-white shadow-chat hover:-translate-y-1 active:translate-y-0 transition-transform duration-200">
+    <span class="absolute inset-0 rounded-full bg-sky animate-pulseRing"></span>
+    <svg class="h-7 w-7 relative" id="chat-icon-open"><use href="#i-chat"/></svg>
+    <svg class="h-6 w-6 relative hidden" id="chat-icon-close"><use href="#i-x"/></svg>
+  </button>
+</div>
+
+<script>
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header shrink-on-scroll
+  const headerBar = document.getElementById('header-bar');
+  const onScrollHeader = () => {
+    if (window.scrollY > 20) {
+      headerBar.classList.add('shadow-[0_16px_40px_-20px_rgba(10,31,77,0.5)]');
+    } else {
+      headerBar.classList.remove('shadow-[0_16px_40px_-20px_rgba(10,31,77,0.5)]');
+    }
+  };
+  document.addEventListener('scroll', onScrollHeader, { passive: true });
+
+  // Mobile menu
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuIconOpen = document.getElementById('menu-icon-open');
+  const menuIconClose = document.getElementById('menu-icon-close');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuIconOpen.classList.toggle('hidden');
+    menuIconClose.classList.toggle('hidden');
+    menuToggle.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.querySelectorAll('.mobile-link').forEach((el) => {
+    el.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    });
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.01, rootMargin: '200px 0px 200px 0px' });
+  revealEls.forEach((el) => io.observe(el));
+  // Safety net: never leave content permanently invisible (e.g. short sections
+  // skipped entirely by a large scroll jump, or if IO misbehaves).
+  setTimeout(() => revealEls.forEach((el) => el.classList.add('is-visible')), 2500);
+
+  // Contact form fake submit
+  const consultForm = document.getElementById('consult-form');
+  const consultSuccess = document.getElementById('consult-success');
+  consultForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!consultForm.checkValidity()) {
+      consultForm.reportValidity();
+      return;
+    }
+    consultForm.classList.add('hidden');
+    consultSuccess.classList.remove('hidden');
+  });
+
+  // Chatbot
+  const chatToggle = document.getElementById('chat-toggle');
+  const chatClose = document.getElementById('chat-close');
+  const chatPanel = document.getElementById('chat-panel');
+  const chatIconOpen = document.getElementById('chat-icon-open');
+  const chatIconClose = document.getElementById('chat-icon-close');
+  const chatMessages = document.getElementById('chat-messages');
+  const chatForm = document.getElementById('chat-form');
+  const chatInput = document.getElementById('chat-input');
+
+  function openChat() {
+    chatPanel.classList.remove('hidden');
+    chatIconOpen.classList.add('hidden');
+    chatIconClose.classList.remove('hidden');
+    chatToggle.setAttribute('aria-label', 'Close chat');
+  }
+  function closeChat() {
+    chatPanel.classList.add('hidden');
+    chatIconOpen.classList.remove('hidden');
+    chatIconClose.classList.add('hidden');
+    chatToggle.setAttribute('aria-label', 'Open chat');
+  }
+  chatToggle.addEventListener('click', () => {
+    chatPanel.classList.contains('hidden') ? openChat() : closeChat();
+  });
+  chatClose.addEventListener('click', closeChat);
+
+  function addMessage(text, from) {
+    const wrap = document.createElement('div');
+    wrap.className = 'flex gap-2 max-w-[85%]' + (from === 'user' ? ' ml-auto justify-end' : '');
+    const bubble = document.createElement('div');
+    if (from === 'user') {
+      bubble.className = 'rounded-2xl rounded-tr-sm bg-royal text-white px-4 py-3 text-[13.5px] leading-[1.6]';
+    } else {
+      bubble.className = 'rounded-2xl rounded-tl-sm bg-white shadow-card px-4 py-3 text-[13.5px] leading-[1.6] text-slate-700';
+    }
+    bubble.textContent = text;
+    wrap.appendChild(bubble);
+    chatMessages.appendChild(wrap);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  }
+
+  function botReplyFor(message) {
+    const m = message.toLowerCase();
+    if (m.includes('service') || m.includes('program') || m.includes('offer')) {
+      return "We offer Medical Weight Loss, Hormone Optimization, Primary Care, Nutrition Guidance, and Progress Monitoring — all personalized to you. Want to see the full breakdown in the Services section?";
+    }
+    if (m.includes('how it works') || m.includes('start') || m.includes('process')) {
+      return "Getting started is simple: 1) Book a consultation, 2) Get your personalized plan, 3) Achieve real, lasting results with ongoing support.";
+    }
+    if (m.includes('book') || m.includes('consult') || m.includes('appointment') || m.includes('schedule')) {
+      return "Great — you can request a consultation using the form on this page, or call us directly at (954) 807-3486.";
+    }
+    if (m.includes('insurance') || m.includes('cost') || m.includes('price') || m.includes('pricing')) {
+      return "Pricing and coverage vary by plan and service. Our care team can walk you through the details during your consultation.";
+    }
+    if (m.includes('hormone')) {
+      return "Hormone optimization addresses imbalances — like menopause, thyroid, or metabolic changes — that can affect your weight, energy, and overall health.";
+    }
+    if (m.includes('hour') || m.includes('phone') || m.includes('call') || m.includes('contact')) {
+      return "You can reach us at (954) 807-3486, or fax (954) 507-1324. Our care team will get back to you promptly.";
+    }
+    return "Great question — for specific medical guidance, our care team can help during a one-on-one consultation. Want to book one now?";
+  }
+
+  function handleUserMessage(text) {
+    if (!text.trim()) return;
+    addMessage(text.trim(), 'user');
+    setTimeout(() => addMessage(botReplyFor(text), 'bot'), 550);
+  }
+
+  chatForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const text = chatInput.value;
+    chatInput.value = '';
+    handleUserMessage(text);
+  });
+
+  document.querySelectorAll('.chat-quick').forEach((btn) => {
+    btn.addEventListener('click', () => handleUserMessage(btn.textContent));
+  });
+</script>
+
+</body>
+</html>
